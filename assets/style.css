@@ -78,6 +78,8 @@ h1 { font: 700 2.1rem/1.15 "Fredoka", sans-serif; margin: .2em 0 .25em; letter-s
 
 .game-photo { width: 100%; border-radius: var(--radius); margin: 18px 0 0; border: 1px solid var(--line); }
 .game-notes { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 20px; margin: 18px 0 0; }
+.game-notes h3 { font: 600 1.15rem "Fredoka", sans-serif; color: var(--accent); margin: 18px 0 6px; }
+.game-notes li { margin: 4px 0; }
 
 .site-footer { text-align: center; padding-top: 26px; padding-bottom: 40px; }
 .footer-title { font: 600 1.1rem "Fredoka", sans-serif; margin: 0 0 10px; }

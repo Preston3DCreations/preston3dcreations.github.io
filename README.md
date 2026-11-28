@@ -33,7 +33,9 @@ Each card box has a QR code pointing to its game's page, for example
    to the home page list automatically.
 
 Don't paste text copied from the official rule book. Link to it instead; the
-publisher owns that text.
+publisher owns that text. If the publisher has no rules online (like Sequence), leave
+out the `rules:` line: the button is hidden, and you can write a short how-to-play
+guide in your own words below the `---` line instead.
 
 ## Fix a broken rules link
 

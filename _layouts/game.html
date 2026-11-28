@@ -15,6 +15,7 @@ layout: default
     {% endif %}
   </div>
 
+  {% if page.rules %}
   <a class="rules-button" href="{{ page.rules }}" target="_blank" rel="noopener">
     <span class="rules-icon" aria-hidden="true">&#128214;</span>
     <span>
@@ -22,6 +23,7 @@ layout: default
       <small>{{ page.rules_label | default: 'From the publisher' }}</small>
     </span>
   </a>
+  {% endif %}
 
   {% if page.photo %}
   <img class="game-photo" src="{{ page.photo | relative_url }}" alt="{{ page.name_display }} card box">
