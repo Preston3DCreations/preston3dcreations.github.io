@@ -6,7 +6,7 @@ layout: default
   <div class="game-hero">
     <span class="game-chip" aria-hidden="true"></span>
     <h1>{{ page.name_display }}</h1>
-    {% if page.players or page.ages %}
+    {% if page.players or page.ages or page.publisher %}
     <p class="facts">
       {% if page.players %}<span>{{ page.players }} players</span>{% endif %}
       {% if page.ages %}<span>Ages {{ page.ages }}</span>{% endif %}
@@ -19,7 +19,7 @@ layout: default
   <a class="rules-button" href="{{ page.rules }}" target="_blank" rel="noopener">
     <span class="rules-icon" aria-hidden="true">&#128214;</span>
     <span>
-      <strong>Open the official rules</strong>
+      <strong>{{ page.rules_title | default: 'Open the official rules' }}</strong>
       <small>{{ page.rules_label | default: 'From the publisher' }}</small>
     </span>
   </a>
